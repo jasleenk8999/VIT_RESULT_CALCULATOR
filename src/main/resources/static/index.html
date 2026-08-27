@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VIT Semester Result</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>VIT Semester Result</h1>
+        <p>Student Result Management System</p>
+    </header>
+
+    <section class="card">
+
+        <h2>Student Details</h2>
+
+        <div class="student-details">
+
+            <div>
+                <label>Registration Number</label>
+                <input type="text" id="regNo"
+                       placeholder="Enter Registration Number">
+            </div>
+
+            <div>
+                <label>Student Name</label>
+                <input type="text" id="studentName"
+                       placeholder="Enter Student Name">
+            </div>
+
+        </div>
+
+        <h2>Subject Marks</h2>
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+                <tr>
+                    <th>Subject</th>
+                    <th>MSE Marks</th>
+                    <th>ESE Marks</th>
+                </tr>
+                </thead>
+
+                <tbody>
+
+                <tr>
+                    <td>
+                        <input id="subject1"
+                               placeholder="Data Structures">
+                    </td>
+
+                    <td>
+                        <input type="number"
+                               id="mse1"
+                               min="0"
+                               max="100">
+                    </td>
+
+                    <td>
+                        <input type="number"
+                               id="ese1"
+                               min="0"
+                               max="100">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <input id="subject2"
+                               placeholder="Java">
+                    </td>
+
+                    <td>
+                        <input type="number"
+                               id="mse2"
+                               min="0"
+                               max="100">
+                    </td>
+
+                    <td>
+                        <input type="number"
+                               id="ese2"
+                               min="0"
+                               max="100">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <input id="subject3"
+                               placeholder="Database">
+                    </td>
+
+                    <td>
+                        <input type="number"
+                               id="mse3"
+                               min="0"
+                               max="100">
+                    </td>
+
+                    <td>
+                        <input type="number"
+                               id="ese3"
+                               min="0"
+                               max="100">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <input id="subject4"
+                               placeholder="Web Technology">
+                    </td>
+
+                    <td>
+                        <input type="number"
+                               id="mse4"
+                               min="0"
+                               max="100">
+                    </td>
+
+                    <td>
+                        <input type="number"
+                               id="ese4"
+                               min="0"
+                               max="100">
+                    </td>
+                </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <button onclick="calculateResult()">
+            Calculate Result
+        </button>
+
+    </section>
+
+
+    <section id="resultSection" class="card result-card">
+
+        <h2>Semester Result</h2>
+
+        <div class="student-result">
+
+            <p>
+                <strong>Name:</strong>
+                <span id="resultName"></span>
+            </p>
+
+            <p>
+                <strong>Registration No:</strong>
+                <span id="resultRegNo"></span>
+            </p>
+
+        </div>
+
+        <table>
+
+            <thead>
+            <tr>
+                <th>Subject</th>
+                <th>MSE</th>
+                <th>ESE</th>
+                <th>Final Marks</th>
+            </tr>
+            </thead>
+
+            <tbody id="resultTable">
+            </tbody>
+
+        </table>
+
+        <div class="summary">
+
+            <div>
+                <span>Total Marks</span>
+                <strong id="total"></strong>
+            </div>
+
+            <div>
+                <span>Percentage</span>
+                <strong id="percentage"></strong>
+            </div>
+
+            <div>
+                <span>Grade</span>
+                <strong id="grade"></strong>
+            </div>
+
+            <div>
+                <span>Result</span>
+                <strong id="result"></strong>
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+<footer class="footer">
+    <p>© 2026 VIT Semester Result System</p>
+    <p>Designed & Developed by <strong>Jasleen Kaur</strong></p>
+</footer>
+</body>
+</html>
